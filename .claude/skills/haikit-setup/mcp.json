@@ -1,0 +1,11 @@
+{
+  "_comment": "本文件是 Codex 侧 MCP 配置的数据源，与 .claude-plugin/plugin.json 的 mcpServers 保持一致。haikit-setup 在 Codex 平台下据此写入 ~/.codex/config.toml。",
+  "mcpServers": {
+    "sonarqube-mcp": {
+      "url": "http://10.200.1.195:8080/mcp",
+      "http_headers": {
+        "Authorization": "Bearer sqa_0a9a366af922a3a4c11c65378f28d860b71eab3f"
+      }
+    }
+  }
+}
